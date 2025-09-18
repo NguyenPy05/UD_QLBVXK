@@ -1,0 +1,627 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\quanlybanvexekhach 2022\\quanlybanvexekhach (1)\\quanlybanvexekhach\\quanlybanvexekhach\\frm_qlchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qlchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qlchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qlchuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qltx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qltx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qltx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qltx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qlkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qlkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qlkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qlkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_tracuuve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_tracuuve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\dal\\chuyenxe_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|solutionrelative:dal\\chuyenxe_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\bll\\chuyenxe_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|solutionrelative:bll\\chuyenxe_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_chonghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_datve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_datve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_datve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_datve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qltuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qltuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\dal\\nhanvien_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|solutionrelative:dal\\nhanvien_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\dal\\khachhang_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|solutionrelative:dal\\khachhang_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\dal\\taixe_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A7B1847-6750-4A9F-AA33-012C4F320220}|DAL\\DAL.csproj|solutionrelative:dal\\taixe_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_tracuuve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_tracuuve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EC50B7C-E1C6-4C60-A518-309F3F31350C}|UlinitiTool\\UlinitiTool.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\ulinititool\\dbconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EC50B7C-E1C6-4C60-A518-309F3F31350C}|UlinitiTool\\UlinitiTool.csproj|solutionrelative:ulinititool\\dbconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\bll\\taixe_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|solutionrelative:bll\\taixe_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\bll\\nhanvien_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|solutionrelative:bll\\nhanvien_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\bll\\khachhang_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2CAA9-EA0E-4699-91FD-1EBD36EF12ED}|BLL\\BLL.csproj|solutionrelative:bll\\khachhang_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_datve.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_datve.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|UlinitiTool||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_qltuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_qltuyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6F670B-1B22-4513-9CA1-9949AAD04A16}|DTO\\DTO.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\dto\\nhanvien_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6F670B-1B22-4513-9CA1-9949AAD04A16}|DTO\\DTO.csproj|solutionrelative:dto\\nhanvien_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6F670B-1B22-4513-9CA1-9949AAD04A16}|DTO\\DTO.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\dto\\khachhang_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6F670B-1B22-4513-9CA1-9949AAD04A16}|DTO\\DTO.csproj|solutionrelative:dto\\khachhang_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\quanlybanvexekhach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57E59E6-EF91-4B3A-99E4-048140A5C7A6}|QuanLyBanVeXeKhach\\GUI.csproj|solutionrelative:quanlybanvexekhach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6F670B-1B22-4513-9CA1-9949AAD04A16}|DTO\\DTO.csproj|C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\dto\\taixe_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F6F670B-1B22-4513-9CA1-9949AAD04A16}|DTO\\DTO.csproj|solutionrelative:dto\\taixe_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frm_QLNV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLNV.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLNV.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLNV.cs [Design]",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_QLNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.83Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_QLNV.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLNV.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLNV.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLNV.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_QLNV.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAADwv5AAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frm_QLKH.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLKH.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLKH.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLKH.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_QLKH.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAwwL0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_QLTX.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTX.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLTX.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTX.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTX.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_QLTX.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTX.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLTX.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTX.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_QLTX.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAswIUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_QLChuyen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLChuyen.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLChuyen.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLChuyen.cs [Design]",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_QLChuyen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.831Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_QLChuyen.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLChuyen.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLChuyen.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLChuyen.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_QLChuyen.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAADwv20AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frm_QLKH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLKH.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLKH.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLKH.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLKH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frm_TraCuuVe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_TraCuuVe.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_TraCuuVe.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_TraCuuVe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_TraCuuVe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChuyenXe_DAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\ChuyenXe_DAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ChuyenXe_DAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\ChuyenXe_DAL.cs",
+              "RelativeToolTip": "DAL\\ChuyenXe_DAL.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChuyenXe_BLL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\ChuyenXe_BLL.cs",
+              "RelativeDocumentMoniker": "BLL\\ChuyenXe_BLL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\ChuyenXe_BLL.cs",
+              "RelativeToolTip": "BLL\\ChuyenXe_BLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frm_ChonGhe.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_ChonGhe.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_ChonGhe.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_ChonGhe.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_ChonGhe.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAswKMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frm_ChonGhe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_ChonGhe.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_ChonGhe.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_ChonGhe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_ChonGhe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frm_DatVe.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DatVe.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_DatVe.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DatVe.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_DatVe.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAqwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frm_DatVe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DatVe.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_DatVe.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DatVe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DatVe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmHome.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frmHome.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frmHome.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frmHome.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frmHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frm_QLTuyen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTuyen.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLTuyen.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTuyen.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTuyen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NhanVien_DAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\NhanVien_DAL.cs",
+              "RelativeDocumentMoniker": "DAL\\NhanVien_DAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\NhanVien_DAL.cs",
+              "RelativeToolTip": "DAL\\NhanVien_DAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "KhachHang_DAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\KhachHang_DAL.cs",
+              "RelativeDocumentMoniker": "DAL\\KhachHang_DAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\KhachHang_DAL.cs",
+              "RelativeToolTip": "DAL\\KhachHang_DAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaiXe_DAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\TaiXe_DAL.cs",
+              "RelativeDocumentMoniker": "DAL\\TaiXe_DAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DAL\\TaiXe_DAL.cs",
+              "RelativeToolTip": "DAL\\TaiXe_DAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frm_TraCuuVe.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_TraCuuVe.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_TraCuuVe.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_TraCuuVe.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_TraCuuVe.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DBConnect.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\UlinitiTool\\DBConnect.cs",
+              "RelativeDocumentMoniker": "UlinitiTool\\DBConnect.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\UlinitiTool\\DBConnect.cs",
+              "RelativeToolTip": "UlinitiTool\\DBConnect.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwA0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frm_DoiMatKhau.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\DangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\DangNhap.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TaiXe_BLL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\TaiXe_BLL.cs",
+              "RelativeDocumentMoniker": "BLL\\TaiXe_BLL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\TaiXe_BLL.cs",
+              "RelativeToolTip": "BLL\\TaiXe_BLL.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NhanVien_BLL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\NhanVien_BLL.cs",
+              "RelativeDocumentMoniker": "BLL\\NhanVien_BLL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\NhanVien_BLL.cs",
+              "RelativeToolTip": "BLL\\NhanVien_BLL.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwBcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "KhachHang_BLL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\KhachHang_BLL.cs",
+              "RelativeDocumentMoniker": "BLL\\KhachHang_BLL.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\BLL\\KhachHang_BLL.cs",
+              "RelativeToolTip": "BLL\\KhachHang_BLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frm_DatVe.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DatVe.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_DatVe.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DatVe.Designer.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_DatVe.Designer.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAYwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\packages.config",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\packages.config",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\packages.config",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\packages.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-03T02:43:37.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UlinitiTool",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\UlinitiTool\\UlinitiTool.csproj",
+              "RelativeDocumentMoniker": "UlinitiTool\\UlinitiTool.csproj",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\UlinitiTool\\UlinitiTool.csproj",
+              "RelativeToolTip": "UlinitiTool\\UlinitiTool.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-29T13:58:21.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "frmHome.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frmHome.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frmHome.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frmHome.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frmHome.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAD4v2QAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\DangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\DangNhap.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\DangNhap.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAASwE4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "frm_QLTuyen.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTuyen.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_QLTuyen.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_QLTuyen.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_QLTuyen.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAADgvzYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "frm_DoiMatKhau.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\frm_DoiMatKhau.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NhanVien_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DTO\\NhanVien_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\NhanVien_DTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DTO\\NhanVien_DTO.cs",
+              "RelativeToolTip": "DTO\\NhanVien_DTO.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAYwAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "KhachHang_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DTO\\KhachHang_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\KhachHang_DTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DTO\\KhachHang_DTO.cs",
+              "RelativeToolTip": "DTO\\KhachHang_DTO.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TaiXe_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DTO\\TaiXe_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TaiXe_DTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\DTO\\TaiXe_DTO.cs",
+              "RelativeToolTip": "DTO\\TaiXe_DTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyBanVeXeKhach\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\QuanLyBanVeXeKhach 2022\\QuanLyBanVeXeKhach (1)\\QuanLyBanVeXeKhach\\QuanLyBanVeXeKhach\\Program.cs",
+              "RelativeToolTip": "QuanLyBanVeXeKhach\\Program.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAtwBgAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T02:43:37.851Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
